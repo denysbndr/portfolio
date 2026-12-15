@@ -8,7 +8,8 @@
 <main><header><span class="tag">Industrial Engineer · Houston, TX</span><h1>Denys Bondarenko</h1><p>I model manufacturing systems to find bottlenecks, estimate capacity and test changes before investing in equipment. I hold an M.S. in Industrial Engineering from NYU Tandon.</p></header>
 <div class="row" id="projects"><h2>Selected projects</h2><small>Industry &amp; academic work</small></div>
 <article id="chip-production"><section><small>01 / Applied Optoelectronics (AOI) · 2026</small><h3>Modeling chip production</h3>
-<p>How does a delay at one workstation affect the rest of a production line? I built a discrete-event simulation to study how variations in processing time and equipment availability affect queues, cycle time and output.</p>
+<p>I developed the simulation software behind this project. I combined FlexSim’s approach to discrete-event modeling with a drawing interface inspired by AutoCAD. The result is an intuitive visual workspace backed by a powerful Python simulation engine.</p>
+<p>I can draw a production line, connect workstations and use Python to define how each station behaves. At AOI, I used the software to study how processing time and equipment availability affect queues, cycle time and output.</p>
 <details><summary>Explore the modeling approach</summary>
 <p>I mapped how work moves between stations and checked production records for inconsistent timestamps. I then fitted probability distributions to observed cycle times and equipment lifetimes.</p>
 <p>Averages can hide the effect of a long delay. Repeated simulation runs let me explore where work accumulates and estimate the likelihood of meeting a production target within a given time.</p>
